@@ -1,122 +1,64 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1224">
-  <meta name="description" content="Ritesh Singh — Software Developer portfolio. Flutter, full-stack web development, React, PHP and AI projects.">
-  <meta property="og:title" content="Ritesh Singh | Software Developer">
-  <meta property="og:description" content="Building useful web and mobile experiences with clean, practical code.">
-  <title>Ritesh Singh | Software Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090711">
+<meta name="description" content="Ritesh Singh — Software Developer portfolio. Flutter, MERN, PHP and full-stack web development.">
+<title>Ritesh Singh — Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>.hp-field{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}</style>
 </head>
 <body>
-  <div class="noise"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Ritesh Singh home"><span class="brand-mark">RS</span><span>RITESH<span class="brand-dot">.</span></span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
-    </nav>
-  </header>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar"><a class="logo" href="#home"><span>RS</span> ritesh<span class="violet">.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="nav"><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact" class="nav-cta">Let's talk ↗</a></nav></header>
+<main class="shell" id="home">
+<section class="bento hero-grid">
+<article class="panel hero-main"><div class="availability"><i></i> OPEN TO SOFTWARE DEVELOPMENT OPPORTUNITIES</div><p class="overline">HELLO, I'M</p><h1>Ritesh<br><span>Singh.</span></h1><h2>Software Developer <b>·</b> Flutter & Full-Stack Web</h2><p class="intro">I build useful digital experiences — from responsive web interfaces to cross-platform mobile apps and the backend systems that power them.</p><div class="actions"><a class="btn primary" href="#work">Explore my work <span>↗</span></a><a class="btn secondary" href="assets/resume.pdf" target="_blank" rel="noopener">View CV ↓</a></div><div class="socials"><a href="mailto:riteshsingh20003@gmail.com">Email</a><a href="https://www.linkedin.com/in/singh-ritesh-923794285" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/riteshsingh20003" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="panel profile-card"><div class="profile-orb"></div><img src="assets/RITESH SINGH.png" alt="Portrait of Ritesh Singh"><span class="profile-label">BUILDING • LEARNING • IMPROVING</span><div class="profile-caption"><strong>Developer mindset</strong><span>Curious by nature. Developer by choice.</span></div></article>
+<article class="panel mini-card mini-location"><span class="mini-icon">⌖</span><div><small>BASED IN</small><strong>Gujarat, India</strong></div><span class="status-dot"></span></article>
+<article class="panel mini-card mini-focus"><span class="mini-icon">✳</span><div><small>FOCUS AREAS</small><strong>Web · Mobile · APIs</strong></div></article>
+</section>
 
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> OPEN TO SOFTWARE DEVELOPMENT OPPORTUNITIES</div>
-        <p class="hero-kicker">HELLO, I'M</p>
-        <h1>Ritesh <span>Singh.</span></h1>
-        <h2>Software Developer <span class="muted">|</span> Flutter & Full-Stack Web</h2>
-        <p class="hero-text">I build responsive web applications and cross-platform mobile experiences — connecting thoughtful interfaces with practical backend functionality.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button button-ghost" href="assets/resume.pdf" target="_blank" rel="noopener">View resume <span>↓</span></a>
-        </div>
-        <div class="quick-links">
-          <a href="mailto:riteshsingh20003@mail.com">riteshsingh20003@mail.com</a>
-          <span>·</span><a href="https://www.linkedin.com/in/singh-ritesh-923794285" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <span>·</span><a href="https://github.com/riteshsingh20003" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="Decorative code illustration">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="code-card"><div class="code-top"><i></i><i></i><i></i><span>developer.js</span></div>
-          <div class="code-lines"><p><b>const</b> developer = {</p><p class="indent">name: <em>'Ritesh Singh'</em>,</p><p class="indent">focus: <em>'Web + Mobile'</em>,</p><p class="indent">build: [<em>'Flutter'</em>, <em>'MERN'</em>],</p><p class="indent">mindset: <em>'Keep learning'</em></p><p>};</p><p class="code-comment">// turning ideas into products ✦</p></div>
-        </div>
-        <div class="floating-tag tag-flutter">◈ Flutter</div><div class="floating-tag tag-react">⚛ React</div><div class="floating-tag tag-api">⌘ REST APIs</div>
-        <div class="hero-glow"></div>
-      </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
+<section class="section" id="work"><div class="section-head"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Case studies<span class="violet">.</span></h2></div><p>Projects built to solve practical problems and strengthen my full-stack development skills.</p></div>
+<div class="bento work-grid">
+<article class="panel project project-large"><div class="project-top"><span>01 — MOBILE + WEB</span><span class="project-symbol pet">✳</span></div><div class="visual visual-pet"><div class="visual-window"><span>PetPal / Dashboard</span><div class="pet-circles"><i>🐾</i><i>♡</i><i>✚</i></div><div class="visual-bars"><b></b><b></b><b></b></div></div></div><div class="project-copy"><div><h3>PetPal — Pet Care Platform</h3><p>Connects pet owners with veterinarians, groomers and trainers. Includes role-based access, appointment scheduling, medical records and reminders.</p></div><div class="chips"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Firestore</span></div><a class="text-link" href="case-petpal.html">Read case study ↗</a> <a class="text-link" href="https://petpal-73e12.web.app/" target="_blank" rel="noopener">Live project ↗</a></div></article>
+<article class="panel project"><div class="project-top"><span>02 — WEB APPLICATION</span><span class="project-symbol">✈</span></div><div class="visual visual-travel"><div class="travel-card"><small>DISCOVER YOUR NEXT TRIP</small><strong>Explore<br>the world.</strong><span>✦ &nbsp; Travel packages</span></div></div><div class="project-copy"><h3>Tourism & Holiday Booking</h3><p>Travel package availability, reservations, authentication and an admin dashboard for managing packages, bookings and users.</p><div class="chips"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Bootstrap</span></div><a class="text-link" href="case-tourism.html">Read case study ↗</a></div></article>
+<article class="panel project"><div class="project-top"><span>03 — INVENTORY SYSTEM</span><span class="project-symbol">＋</span></div><div class="visual visual-pharma"><div class="stock-ui"><div><small>INVENTORY OVERVIEW</small><strong>Medicine stock</strong></div><div class="stock-row"><i></i><span>Paracetamol</span><b>In stock</b></div><div class="stock-row"><i></i><span>Vitamin tablets</span><b>In stock</b></div><div class="stock-row"><i></i><span>First aid</span><b>Low stock</b></div></div></div><div class="project-copy"><h3>Pharmacy Inventory Management</h3><p>Tracks medicine stock, expiry dates and suppliers, with invoice generation and validated stock reduction.</p><div class="chips"><span>PHP</span><span>MySQL</span></div><a class="text-link" href="case-pharmacy.html">Read case study ↗</a></div></article>
+<article class="panel project project-wide"><div class="project-top"><span>04 — FRONTEND PORTAL</span><span class="project-symbol">⌘</span></div><div class="wide-inner"><div class="visual visual-hospital"><div class="hospital-ui"><div class="hospital-side"></div><div class="hospital-main"><b>Patient overview</b><i></i><i></i><i></i></div></div></div><div class="project-copy"><h3>Hospital & Laboratory Portal</h3><p>Patient intake, test scheduling and lab report interfaces, with dashboards to search, filter and review laboratory records.</p><div class="chips"><span>React.js</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span></div><a class="text-link" href="case-hospital.html">Read case study ↗</a></div></div></article>
+</div></section>
 
-    <section class="section section-wrap" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious by nature.<br><span>Developer by choice.</span></h2></div>
-      <div class="about-grid">
-        <div class="about-lead"><p class="large-copy">I’m a software developer with hands-on internship and project experience across Flutter/Dart, MERN, PHP and MySQL.</p><p>I enjoy building clean user interfaces, integrating REST APIs, implementing authentication and CRUD workflows, and learning how complete applications work from frontend to backend.</p><p>My approach is practical: understand the problem, build a clear solution, test it, and keep improving.</p></div>
-        <div class="stats-grid"><div class="stat"><strong>3+</strong><span>Internship experiences</span></div><div class="stat"><strong>4</strong><span>Featured projects</span></div><div class="stat"><strong>2</strong><span>Engineering qualifications</span></div><div class="stat"><strong>∞</strong><span>Things to learn</span></div></div>
-      </div>
-    </section>
+<section class="section bento about-grid" id="about"><article class="panel about-main"><p class="eyebrow">02 / ABOUT ME</p><h2>Thoughtful code.<br><span class="violet">Useful products.</span></h2><p>I'm a software developer with hands-on experience across Flutter/Dart, MERN, PHP and MySQL through internships and projects. I enjoy creating responsive interfaces, integrating REST APIs, implementing authentication and CRUD workflows, and understanding how complete applications work end to end.</p><p>My approach is practical: understand the problem, build a clear solution, test it, and keep improving.</p></article><article class="panel stat-card"><small>INTERNSHIP EXPERIENCES</small><strong>03</strong><span>Mobile, full-stack & web development</span></article><article class="panel stat-card"><small>FEATURED PROJECTS</small><strong>04</strong><span>Practical applications & platforms</span></article></section>
 
-    <section class="section section-wrap" id="experience">
-      <div class="section-heading"><p class="eyebrow">02 / EXPERIENCE</p><h2>Where I’ve <span>grown.</span></h2><p class="section-intro">Internship experience spanning mobile applications, full-stack development and responsive web development.</p></div>
-      <div class="timeline">
-        <article class="timeline-item"><div class="timeline-date">JAN 2026 — APR 2026</div><div class="timeline-body"><div class="timeline-title"><h3>Flutter App Development Intern</h3><span class="company">Infinite Technologies</span></div><ul><li>Developed cross-platform Android and web applications using Flutter and Dart.</li><li>Built modular, responsive UI screens following Material Design principles.</li><li>Integrated REST APIs, processed JSON data and managed local state.</li></ul><div class="chips"><span>Flutter</span><span>Dart</span><span>REST APIs</span></div></div></article>
-        <article class="timeline-item"><div class="timeline-date">JUN 2025 — JUL 2025</div><div class="timeline-body"><div class="timeline-title"><h3>MERN Stack Developer Intern</h3><span class="company">CreArt Solutions Pvt. Ltd. · Ahmedabad</span></div><ul><li>Developed backend logic and RESTful APIs using Node.js and Express.js.</li><li>Worked with MongoDB authentication, validation and CRUD operations.</li><li>Used Git workflows while delivering full-stack modules.</li></ul><div class="chips"><span>MongoDB</span><span>Express.js</span><span>Node.js</span><span>Git</span></div></div></article>
-        <article class="timeline-item"><div class="timeline-date">AUG 2024 — SEP 2024</div><div class="timeline-body"><div class="timeline-title"><h3>Web Developer Intern</h3><span class="company">Miracle TechnoLabs</span></div><ul><li>Developed responsive web applications using HTML, CSS, JavaScript, PHP and MySQL.</li><li>Integrated PHP with MySQL for data management and persistence.</li><li>Built mobile-responsive interfaces with cross-browser compatibility.</li></ul><div class="chips"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML/CSS</span></div></div></article>
-        <article class="timeline-item"><div class="timeline-date">JUL 2025</div><div class="timeline-body"><div class="timeline-title"><h3>Agritech Research & Development Using AI</h3><span class="company">CSRBOX · Internship project</span></div><ul><li>Worked on research and analysis for AI applications in agriculture.</li><li>Contributed to the concept of an AI-powered agricultural insights dashboard for sustainable farming.</li><li>Explored data preparation, Power BI dashboards and DAX-based metrics.</li></ul><div class="chips"><span>AI Research</span><span>Python</span><span>Power BI</span><span>DAX</span></div></div></article>
-      </div>
-    </section>
+<section class="section" id="skills"><div class="section-head"><div><p class="eyebrow">03 / TOOLKIT</p><h2>Skills & tools<span class="violet">.</span></h2></div><p>A growing toolkit across frontend, backend, databases and delivery.</p></div><div class="bento skills-grid">
+<article class="panel skill-panel"><span class="skill-icon">⌘</span><h3>Languages</h3><div class="chips"><span>Dart</span><span>JavaScript</span><span>PHP</span><span>Python</span><span>C</span><span>C++</span><span>SQL</span><span>HTML5</span><span>CSS3</span></div></article>
+<article class="panel skill-panel"><span class="skill-icon">◈</span><h3>Frameworks & libraries</h3><div class="chips"><span>Flutter</span><span>React.js</span><span>ASP.NET</span><span>Bootstrap</span><span>Node.js</span><span>Express.js</span></div></article>
+<article class="panel skill-panel"><span class="skill-icon">▤</span><h3>Databases & backend</h3><div class="chips"><span>MySQL</span><span>MongoDB</span><span>Firebase</span><span>Firestore</span><span>Realtime Database</span><span>REST APIs</span></div></article>
+<article class="panel skill-panel"><span class="skill-icon">⌁</span><h3>Tools & practices</h3><div class="chips"><span>Git</span><span>GitHub</span><span>XAMPP</span><span>phpMyAdmin</span><span>Manual Testing</span><span>SDLC</span></div></article>
+<article class="panel soft-panel"><p class="eyebrow">HOW I WORK</p><div class="soft-list"><span>Collaboration</span><span>Problem-solving</span><span>Time management</span><span>Adaptability</span><span>Attention to detail</span><span>Ownership</span><span>Communication</span><span>User-centric thinking</span></div></article></div></section>
 
-    <section class="section section-wrap" id="projects">
-      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects with a <span>purpose.</span></h2><p class="section-intro">A selection of academic and practical projects. Project links can be added when public repositories or live demos are available.</p></div>
-      <div class="project-grid">
-        <article class="project-card project-featured"><div class="project-number">01 / MOBILE + WEB</div><div class="project-icon">🐾</div><h3>PetPal — Pet Care & Services Platform</h3><p>A platform connecting pet owners with veterinarians, groomers and trainers. Includes role-based access, appointment scheduling, medical records and reminders.</p><div class="chips"><span>Flutter</span><span>Dart</span><span>Firebase Auth</span><span>Firestore</span></div><div class="project-foot"><span>Care coordination platform</span><a href="https://petpal-73e12.web.app/" target="_blank" rel="noopener">Live project ↗</a></div></article>
-        <article class="project-card"><div class="project-number">02 / WEB APPLICATION</div><div class="project-icon">✈</div><h3>Tourism & Holiday Booking Platform</h3><p>Booking platform for travel packages, availability and reservations, with authentication, session management and an admin CRUD dashboard.</p><div class="chips"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Bootstrap</span></div><div class="project-foot"><span>Booking + admin workflows</span><span class="project-status">Academic project</span></div></article>
-        <article class="project-card"><div class="project-number">03 / MANAGEMENT SYSTEM</div><div class="project-icon">✚</div><h3>Pharmacy Inventory Management</h3><p>Inventory system for medicine stock, expiry dates and supplier records, with invoice generation and stock reduction supported by database validation.</p><div class="chips"><span>PHP</span><span>MySQL</span></div><div class="project-foot"><span>Inventory + billing</span><span class="project-status">Academic project</span></div></article>
-        <article class="project-card"><div class="project-number">04 / FRONTEND PORTAL</div><div class="project-icon">⌘</div><h3>Hospital & Laboratory Information Portal</h3><p>Frontend interfaces for patient intake, test scheduling and lab report management, with dashboards to search, filter and review laboratory records.</p><div class="chips"><span>React.js</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span></div><div class="project-foot"><span>Healthcare information UI</span><span class="project-status">Academic project</span></div></article>
-        <article class="project-card project-wide"><div class="project-number">05 / AI + DATA VISUALIZATION</div><div class="project-icon">🌱</div><div><h3>AI-Powered Agricultural Insights Dashboard</h3><p>Internship concept focused on using agricultural datasets and AI model outputs to identify trends, support resource management and encourage sustainable farming. The documented workflow included data sourcing and preparation, Power BI dashboard design, DAX measures and publishing/presentation.</p><div class="chips"><span>AI Research</span><span>Python</span><span>Power BI</span><span>DAX</span></div></div></article>
-      </div>
-    </section>
+<section class="section" id="experience"><div class="section-head"><div><p class="eyebrow">04 / EXPERIENCE</p><h2>Experience<span class="violet">.</span></h2></div><p>Learning through internships, collaboration and hands-on development.</p></div><div class="panel timeline">
+<article><time>JAN 2026 — APR 2026</time><div><h3>Flutter App Development Intern <span>Infinite Technologies</span></h3><p>Developed cross-platform Android and web applications using Flutter and Dart; built responsive Material UI screens, integrated REST APIs and processed JSON data.</p></div></article>
+<article><time>JUN 2025 — JUL 2025</time><div><h3>MERN Stack Developer Intern <span>CreArt Solutions</span></h3><p>Developed backend logic and RESTful APIs using Node.js and Express.js; implemented MongoDB authentication, validation and CRUD operations; collaborated using Git.</p></div></article>
+<article><time>AUG 2024 — SEP 2024</time><div><h3>Web Developer Intern <span>Miracle TechnoLabs</span></h3><p>Built responsive web applications using HTML5, CSS3, JavaScript, PHP and MySQL, including database integration and cross-browser interfaces.</p></div></article>
+</div></section>
 
-    <section class="section section-wrap" id="skills">
-      <div class="section-heading"><p class="eyebrow">04 / TOOLKIT</p><h2>Tools I work <span>with.</span></h2></div>
-      <div class="skills-layout">
-        <div class="skill-group"><h3>Languages</h3><div class="skill-list"><span>Dart</span><span>JavaScript</span><span>PHP</span><span>Python</span><span>C</span><span>C++</span><span>SQL</span><span>HTML5</span><span>CSS3</span></div></div>
-        <div class="skill-group"><h3>Frameworks & Libraries</h3><div class="skill-list"><span>Flutter</span><span>React.js</span><span>ASP.NET</span><span>Bootstrap</span><span>Node.js</span><span>Express.js</span></div></div>
-        <div class="skill-group"><h3>Databases & Backend</h3><div class="skill-list"><span>MySQL</span><span>MongoDB</span><span>Firebase</span><span>Cloud Firestore</span><span>Realtime Database</span><span>REST APIs</span></div></div>
-        <div class="skill-group"><h3>Tools & Practices</h3><div class="skill-list"><span>Git</span><span>GitHub</span><span>XAMPP</span><span>phpMyAdmin</span><span>Manual Testing</span><span>SDLC</span></div></div>
-      </div>
-      <div class="soft-skills"><span>Team collaboration</span><span>Problem-solving</span><span>Time management</span><span>Adaptability</span><span>Attention to detail</span></div>
-    </section>
+<section class="section bento education-grid"><article class="panel education"><p class="eyebrow">05 / EDUCATION</p><h2>Education<span class="violet">.</span></h2><div><small>2023 — 2026</small><h3>Bachelor of Engineering</h3><p>Computer Engineering · Sardar Patel College of Engineering and Technology</p><b>GPA 7.1 / 10</b></div><div><small>2020 — 2023</small><h3>Diploma</h3><p>Computer Engineering · Tolani F.G. Polytechnic, Gandhidham</p><b>GPA 7.99 / 10</b></div></article>
+<article class="panel certifications"><p class="eyebrow">CONTINUOUS LEARNING</p><h3>Certifications</h3><ul><li>IBM SkillsBuild — AI Masterclass & Applied Machine Learning Foundations · Jul 2025</li><li>AcmeGrade — Artificial Intelligence & Large Language Models · Aug 2024</li><li>Infinite Technologies — Advanced Cross-Platform App Development with Flutter · 2026</li></ul><a class="text-link" href="#certificates">View certificate gallery ↓</a></article></section>
 
-    <section class="section section-wrap" id="education">
-      <div class="section-heading"><p class="eyebrow">05 / EDUCATION</p><h2>Learning is a <span>journey.</span></h2></div>
-      <div class="education-grid"><article class="education-card"><span class="edu-year">2023 — 2026</span><h3>Bachelor of Engineering</h3><p>Computer Engineering</p><strong>Sardar Patel College of Engineering and Technology</strong><span class="edu-score">GPA · 7.1 / 10</span></article><article class="education-card"><span class="edu-year">2020 — 2023</span><h3>Diploma</h3><p>Computer Engineering</p><strong>Tolani F.G. Polytechnic, Gandhidham</strong><span class="edu-score">GPA · 7.99 / 10</span></article></div>
-    </section>
+<section class="section" id="certificates"><div class="section-head"><div><p class="eyebrow">06 / CERTIFICATES</p><h2>Learning archive<span class="violet">.</span></h2></div></div><div class="certificate-grid">
+<a href="assets/certificate-android-creart.jpg"><img src="assets/certificate-android-creart.jpg" alt="CreArt Android certificate"><span>Android App Development</span></a>
+<a href="assets/certificate-flutter-creart.jpg"><img src="assets/certificate-flutter-creart.jpg" alt="CreArt Flutter certificate"><span>Flutter App Development</span></a>
+<a href="assets/certificate-mern-creart.jpg"><img src="assets/certificate-mern-creart.jpg" alt="CreArt MERN certificate"><span>MERN Stack</span></a>
+<a href="assets/certificate-react-creart.jpg"><img src="assets/certificate-react-creart.jpg" alt="CreArt React certificate"><span>React.js</span></a>
+<a href="assets/certificate-web-design-creart.jpg"><img src="assets/certificate-web-design-creart.jpg" alt="CreArt web design certificate"><span>Web Designing</span></a>
+<a href="assets/certificate-php-creart.jpg"><img src="assets/certificate-php-creart.jpg" alt="CreArt PHP certificate"><span>PHP Programming</span></a>
+<a href="assets/certificate-python-django-creart.jpg"><img src="assets/certificate-python-django-creart.jpg" alt="CreArt Python Django certificate"><span>Python / Django</span></a>
+<a href="assets/certificate-ai-acmegrade.jpg"><img src="assets/certificate-ai-acmegrade.jpg" alt="AcmeGrade AI certificate"><span>Artificial Intelligence</span></a></div></section>
 
-    <section class="section section-wrap" id="certificates">
-      <div class="section-heading"><p class="eyebrow">06 / CERTIFICATES</p><h2>Proof of <span>progress.</span></h2><p class="section-intro">Training and internship certificates supplied with the portfolio materials.</p></div>
-      <div class="certificate-grid">
-        <a class="certificate" href="assets/certificate-android-creart.jpg" target="_blank"><img src="assets\RITESH SINGH.png" alt="Infintie Technologies Android app development internship completion certificate"><span><b>Android App Development</b><small>Infintie Technologies · APRIL 2026</small></span><i>↗</i></a>
-        <a class="certificate" href="assets/certificate-android-creart.jpg" target="_blank"><img src="assets/certificate-android-creart.jpg" alt="CreArt Android app development internship completion certificate"><span><b>Android App Development</b><small>CreArt Solutions · July 2025</small></span><i>↗</i></a>
-        <a class="certificate" href="assets/certificate-flutter-creart.jpg" target="_blank"><img src="assets/certificate-flutter-creart.jpg" alt="CreArt Flutter app development internship certificate"><span><b>Flutter App Development</b><small>CreArt Solutions · July 2025</small></span><i>↗</i></a>
-        <a class="certificate" href="assets/certificate-mern-creart.jpg" target="_blank"><img src="assets/certificate-mern-creart.jpg" alt="CreArt MERN stack internship certificate"><span><b>MERN Stack Development</b><small>CreArt Solutions · July 2025</small></span><i>↗</i></a>
-        <a class="certificate" href="assets/certificate-react-creart.jpg" target="_blank"><img src="assets/certificate-react-creart.jpg" alt="CreArt React JS training certificate"><span><b>React.js</b><small>CreArt Solutions · July 2025</small></span><i>↗</i></a>
-        <a class="certificate" href="assets/certificate-web-design-creart.jpg" target="_blank"><img src="assets/certificate-web-design-creart.jpg" alt="CreArt web designing certificate"><span><b>Web Designing</b><small>CreArt Solutions · July 2025</small></span><i>↗</i></a>
-        <a class="certificate" href="assets/certificate-php-creart.jpg" target="_blank"><img src="assets/certificate-php-creart.jpg" alt="CreArt PHP programming certificate"><span><b>PHP Programming</b><small>CreArt Solutions · February 2025</small></span><i>↗</i></a>
-        <a class="certificate" href="assets/certificate-python-django-creart.jpg" target="_blank"><img src="assets/certificate-python-django-creart.jpg" alt="CreArt Python Django training certificate"><span><b>Python / Django</b><small>CreArt Solutions · February 2025</small></span><i>↗</i></a>
-        <a class="certificate" href="assets/certificate-ai-acmegrade.jpg" target="_blank"><img src="assets/certificate-ai-acmegrade.jpg" alt="AcmeGrade AI training completion certificate"><span><b>Artificial Intelligence</b><small>AcmeGrade · August 2024</small></span><i>↗</i></a>
-        
-      </div>
-      <p class="certificate-note">Additional certification listed in the resume: IBM SkillsBuild — AI Masterclass & Applied Machine Learning Foundations (July 2025), and Infinite Technologies — Advanced Cross-Platform App Development with Flutter (2026). Upload the original certificate scans to display them here.</p>
-    </section>
-
-    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><p class="eyebrow">07 / CONTACT</p><h2>Have a project or<br><span>opportunity in mind?</span></h2><p>I’m interested in software development opportunities where I can contribute, learn and build useful products.</p><a class="button button-light" href="mailto:riteshsingh20003@mail.com?subject=Opportunity%20for%20Ritesh%20Singh">Get in touch <span>↗</span></a><div class="contact-links"><a href="mailto:riteshsingh20003@mail.com">Email</a><a href="https://www.linkedin.com/in/singh-ritesh-923794285" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/riteshsingh20003" target="_blank" rel="noopener">GitHub ↗</a><a href="assets/resume.pdf" target="_blank">Resume ↓</a></div></div></section>
-  </main>
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">RS</span><span>RITESH<span class="brand-dot">.</span></span></a><span>Designed & built with care · © <span id="year"></span> Ritesh Singh</span><a href="#home">Back to top ↑</a></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<section class="section contact-section" id="contact"><div class="bento contact-grid"><article class="panel contact-copy"><p class="eyebrow">07 / CONTACT</p><h2>Let's build<br><span class="violet">something useful.</span></h2><p>Have an opportunity, collaboration or project in mind? Send a message and let's connect.</p><div class="contact-details"><a href="mailto:riteshsingh20003@gmail.com">riteshsingh20003@gmail.com</a><a href="tel:+919998511830">+91 99985 11830</a><a href="https://www.linkedin.com/in/singh-ritesh-923794285" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/riteshsingh20003" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<form class="panel contact-form" id="contactForm"><label>Your name<input name="name" required placeholder="Name"></label><label>Email address<input type="email" name="email" required placeholder="you@example.com"></label><label>What would you like to discuss?<textarea name="message" rows="5" required placeholder="Tell me a little about your idea or opportunity..."></textarea></label><label class="hp-field" aria-hidden="true">Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label><button class="btn primary" type="submit">Send message <span>↗</span></button><small>Your message is sent securely through the portfolio contact service.</small></form></div></section>
+<footer><a class="logo" href="#home"><span>RS</span> ritesh<span class="violet">.</span></a><span>Designed & built with care · © <b id="year"></b> Ritesh Singh</span><a href="#home">Back to top ↑</a></footer>
+</main><script>window.PORTFOLIO_API_URL="";</script><script src="script.js"></script></body></html>
